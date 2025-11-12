@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+  <!-- Fundo gradiente -->
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#6366f1;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ec4899;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="grad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#fbbf24;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f59e0b;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Círculo de fundo -->
+  <circle cx="100" cy="100" r="95" fill="url(#grad1)"/>
+  
+  <!-- Globo estilizado -->
+  <circle cx="100" cy="100" r="60" fill="none" stroke="white" stroke-width="3"/>
+  <ellipse cx="100" cy="100" rx="60" ry="30" fill="none" stroke="white" stroke-width="2"/>
+  <ellipse cx="100" cy="100" rx="30" ry="60" fill="none" stroke="white" stroke-width="2"/>
+  <line x1="40" y1="100" x2="160" y2="100" stroke="white" stroke-width="2"/>
+  
+  <!-- Gráfico de crescimento -->
+  <path d="M 60 130 L 80 110 L 100 120 L 120 90 L 140 100" 
+        fill="none" stroke="url(#grad2)" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="140" cy="100" r="6" fill="#fbbf24"/>
+  
+  <!-- Estrela de destaque -->
+  <path d="M 150 50 L 155 60 L 166 62 L 158 70 L 160 81 L 150 76 L 140 81 L 142 70 L 134 62 L 145 60 Z" 
+        fill="#fbbf24"/>
+</svg>
